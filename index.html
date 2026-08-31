@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index,follow">
+  <meta name="bingbot" content="index,follow">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+  <title>湖南卫视在线直播3_高清影视点播_热门短剧在线观看 | 追剧新体验</title>
+  <meta name="description" content="湖南卫视在线直播3作为专业高清影视点播与热门短剧在线观看平台，聚合海量正版影库资源，同时搭载智能推荐算法与极速播放引擎，为用户打造流畅沉浸的追剧体验，让每一刻观影都畅快淋漓，欢迎下载湖南卫视在线直播3开启精彩之旅。">
+  <meta name="keywords" content="湖南卫视在线直播3,高清影视点播,热门短剧,在线观看,追剧平台,极速播放,智能推荐,正版影库">
+  <style>
+    /* ===== 全局重置 & 变量 ===== */
+    *{margin:0;padding:0;box-sizing:border-box}
+    :root{
+      --primary:#3B82F6;--primary-light:#60A5FA;--secondary:#8B5CF6;
+      --accent:#F59E0B;--bg:#0B1220;--bg-light:#1A2333;
+      --card-bg:rgba(255,255,255,0.05);--text:#E2E8F0;--text-2:#94A3B8;
+      --radius-lg:24px;--radius-pill:70px;--space:40px;--max-w:1200px;
+      --font-size:17px;--line-h:1.9;--shadow:0 8px 32px rgba(0,0,0,.35);
+      --neon-glow:0 0 20px rgba(59,130,246,.3);
+    }
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'PingFang SC',system-ui,'Microsoft YaHei',sans-serif;
+      font-size:var(--font-size);line-height:var(--line-h);
+      background:linear-gradient(135deg,var(--bg),var(--bg-light));
+      color:var(--text);overflow-x:hidden;
+    }
+    a{text-decoration:none;color:inherit}
+    ul{list-style:none}
+    h1,h2,h3{line-height:1.3}
+    /* ===== 滚动进度条 ===== */
+    .scroll-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:9999;background:rgba(255,255,255,.1)}
+    .scroll-progress span{display:block;height:100%;background:linear-gradient(90deg,var(--primary),var(--secondary));transition:width .15s}
+    /* ===== 粒子背景 ===== */
+    #particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.45}
+    body>*:not(.scroll-progress):not(#particles){position:relative;z-index:1}
+    /* ===== 导航栏 ===== */
+    .site-nav{
+      position:fixed;top:0;left:0;width:100%;z-index:1000;
+      background:rgba(11,18,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav-container{max-width:var(--max-w);margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:66px}
+    .nav-logo{display:flex;align-items:center;gap:12px;height:42px}
+    .logo-icon{width:42px;height:42px;border-radius:8px;background:linear-gradient(135deg,var(--primary),var(--secondary));display:flex;align-items:center;justify-content:center;flex-shrink:0}
+    .logo-icon svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .logo-text{font-size:1.3rem;font-weight:800;letter-spacing:1px;background:linear-gradient(90deg,var(--text),#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .nav-menu{display:flex;gap:32px;align-items:center}
+    .nav-menu a{color:var(--text-2);font-size:.92rem;transition:color .3s;font-weight:500}
+    .nav-menu a:hover{color:var(--primary-light)}
+    @media(max-width:768px){
+      .nav-menu{display:none}
+      .nav-container{padding:0 16px}
+    }
+    /* ===== Banner ===== */
+    .banner{
+      min-height:600px;height:65vh;padding:110px 24px 60px;background:
+        radial-gradient(circle at 20% 80%,rgba(59,130,246,.15),transparent 60%),
+        radial-gradient(circle at 80% 20%,rgba(139,92,246,.12),transparent 50%),
+        linear-gradient(180deg,var(--bg),var(--bg-light));
+      display:flex;align-items:center;justify-content:center;
+    }
+    .banner-container{max-width:var(--max-w);margin:0 auto;display:flex;gap:60px;align-items:center;width:100%;flex-wrap:wrap;justify-content:center}
+    .banner-left{flex:1 1 460px;min-width:320px}
+    .float-tag{
+      display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.92);color:var(--bg);
+      padding:6px 16px;border-radius:50px;font-size:.8rem;font-weight:700;margin-bottom:24px;box-shadow:0 4px 16px rgba(0,0,0,.2);
+    }
+    .float-tag svg{width:14px;height:14px;stroke:var(--primary)}
+    .banner-left h1{font-size:3rem;font-weight:900;margin-bottom:18px;color:#fff;letter-spacing:1px}
+    .banner-left .sub{color:var(--text-2);font-size:1.05rem;margin-bottom:20px;line-height:1.8}
+    .capsule-group{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+    .capsule-group span{
+      padding:6px 18px;border-radius:50px;font-size:.8rem;color:rgba(255,255,255,.8);
+      background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);
+    }
+    .banner-btns{display:flex;gap:16px;flex-wrap:wrap}
+    .btn-primary,.btn-secondary{padding:12px 28px;border-radius:50px;font-size:.95rem;font-weight:600;transition:all .3s;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+    .btn-primary{background:var(--primary);color:#fff;border:1px solid var(--primary)}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(59,130,246,.4);background:#2b6cff}
+    .btn-secondary{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
+    .btn-secondary:hover{transform:translateY(-3px);background:rgba(255,255,255,.14)}
+    /* Banner 窗口 */
+    .banner-right{flex:1 1 460px;min-width:320px}
+    .browser-window{
+      background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1);border-radius:18px;
+      box-shadow:var(--shadow),var(--neon-glow);backdrop-filter:blur(12px);overflow:hidden;
+    }
+    .browser-bar{display:flex;align-items:center;gap:8px;padding:14px 18px;background:rgba(0,0,0,.35);border-bottom:1px solid rgba(255,255,255,.06)}
+    .browser-bar i{width:10px;height:10px;border-radius:50%;display:inline-block}
+    .browser-bar i:nth-child(1){background:#ff5f57}
+    .browser-bar i:nth-child(2){background:#febc2e}
+    .browser-bar i:nth-child(3){background:#28c840}
+    .browser-body{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:0;padding:22px;min-height:240px}
+    .browser-body .col{border-right:1px solid rgba(255,255,255,.06);padding:0 14px}
+    .browser-body .col:last-child{border-right:none}
+    .browser-body .col:nth-child(2){display:flex;align-items:center;justify-content:center}
+    .col h4{font-size:.8rem;color:var(--text-2);margin-bottom:12px;letter-spacing:1px}
+    .col .product-name{font-size:1.1rem;font-weight:700;color:#fff;margin-top:8px}
+    .col ul li{font-size:.72rem;color:var(--text-2);padding:4px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+    .col ul li span{color:var(--accent);font-weight:600;margin-left:4px}
+    .ring-box{width:100%;max-width:180px}
+    .ring-box svg{width:100%;height:auto}
+    @media(max-width:768px){
+      .banner{height:auto;padding:100px 16px 40px}
+      .banner-container{flex-direction:column}
+      .banner-left h1{font-size:2rem}
+      .browser-body{grid-template-columns:1fr 1fr}
+      .browser-body .col:nth-child(2){grid-column:1/-1;order:-1;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.06)}
+    }
+    /* ===== 通用 section ===== */
+    .section{padding:80px 24px;max-width:var(--max-w);margin:0 auto}
+    .section-head{text-align:center;margin-bottom:60px}
+    .section-head h2{font-size:2.2rem;font-weight:900;color:#fff;letter-spacing:1px}
+    .section-head p{color:var(--text-2);font-size:1rem;margin-top:14px}
+    .section-divider{display:block;width:80px;height:3px;background:linear-gradient(90deg,var(--primary),var(--secondary));border-radius:4px;margin:22px auto 0}
+    @media(max-width:768px){
+      .section{padding:56px 16px}
+      .section-head h2{font-size:1.6rem}
+    }
+    /* ===== 核心优势 ===== */
+    #section-advantage{position:relative}
+    .advantage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:20px}
+    .advantage-card{
+      background:var(--card-bg);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);
+      border-radius:var(--radius-pill);padding:36px 32px;text-align:center;transition:all .35s;
+      box-shadow:0 4px 20px rgba(0,0,0,.2);
+    }
+    .advantage-card:hover{transform:translateY(-8px);border-color:var(--primary-light);box-shadow:var(--shadow),var(--neon-glow)}
+    .advantage-icon{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--primary),var(--secondary));display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:0 4px 16px rgba(59,130,246,.3)}
+    .advantage-icon svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2>
+    .advantage-card h3{font-size:1.15rem;font-weight:700;margin-bottom:12px;color:#fff}
+    .advantage-card p{font-size:.82rem;color:var(--text-2);line-height:1.7}
+    @media(max-width:1024px){.advantage-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.advantage-grid{grid-template-columns:1fr}.advantage-card{padding:28px 24px}}
+    /* ===== 精选视频 ===== */
+    #section-video{background:var(--bg)}
+    .video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
+    .video-card{
+      background:var(--card-bg);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-lg);
+      overflow:hidden;transition:all .35s;backdrop-filter:blur(10px);cursor:pointer;
+    }
+    .video-card:hover{transform:translateY(-8px);border-color:var(--primary-light);box-shadow:var(--shadow),var(--neon-glow)}
+    .video-thumbnail{height:170px;background:linear-gradient(135deg,#1e3a5f,#4f3d8a);position:relative;display:flex;align-items:center;justify-content:center}
+    .video-thumbnail .tag{position:absolute;top:12px;left:12px;background:var(--primary);color:#fff;font-size:.68rem;padding:4px 12px;border-radius:50px;display:flex;align-items:center;gap:4px;font-weight:600}
+    .video-thumbnail .tag svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2}
+    .play-btn{
+      width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);
+      display:flex;align-items:center;justify-content:center;transition:all .3s;cursor:pointer;z-index:2;
+      box-shadow:0 4px 16px rgba(0,0,0,.3);
+    }
+    .play-btn svg{width:20px;height:20px;fill:var(--primary);margin-left:3px}
+    .video-card:hover .play-btn{transform:scale(1.1);background:#fff}
+    .video-duration{position:absolute;bottom:12px;right:12px;background:rgba(0,0,0,.75);color:#fff;font-size:.72rem;padding:4px 12px;border-radius:30px}
+    .video-info{padding:20px 20px 18px}
+    .video-title{font-size:1rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;margin-bottom:8px}
+    .video-desc{font-size:.8rem;color:var(--text-2);line-height:1.7;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .video-meta{display:flex;gap:16px;margin-bottom:14px}
+    .video-meta span{display:flex;align-items:center;gap:4px;font-size:.75rem;color:var(--text-2)}
+    .video-meta svg{width:15px;height:15px;stroke:var(--text-2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .video-tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag-video{background:var(--primary);color:#fff;font-size:.7rem;padding:3px 12px;border-radius:30px;font-weight:600}
+    .tag{background:rgba(255,255,255,.08);color:var(--text-2);font-size:.7rem;padding:3px 12px;border-radius:30px;font-weight:500}
+    @media(max-width:1024px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.video-grid{grid-template-columns:1fr}.video-thumbnail{height:200px}}
+    /* ===== 相关资讯 ===== */
+    #section-news{background:var(--bg-light);position:relative}
+    .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;grid-auto-rows:1fr;margin-top:20px}
+    .news-card{
+      background:var(--card-bg);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-lg);
+      padding:28px;transition:all .35s;min-height:250px;display:flex;flex-direction:column;backdrop-filter:blur(10px);
+    }
+    .news-card:hover{transform:translateY(-8px);border-color:var(--primary-light);box-shadow:var(--shadow)}
+    .news-date{font-size:.72rem;color:var(--primary-light);font-weight:600;margin-bottom:12px;letter-spacing:.5px}
+    .news-title{font-size:1rem;font-weight:700;color:#fff;margin-bottom:12px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3em}
+    .news-excerpt{font-size:.82rem;color:var(--text-2);line-height:1.7;margin-bottom:20px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+    .news-link{font-size:.82rem;color:var(--text-2);font-weight:500;margin-top:auto;display:inline-flex;align-items:center;gap:4px;transition:color .3s}
+    .news-link:hover{color:var(--primary-light)}
+    .news-link svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
+    @media(max-width:1024px){.news-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:640px){.news-grid{grid-template-columns:1fr}}
+    /* ===== FAQ ===== */
+    #section-faq{background:var(--bg)}
+    .faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+    .faq-item{
+      background:var(--card-bg);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-lg);
+      transition:all .35s;overflow:hidden;backdrop-filter:blur(10px);
+    }
+    .faq-item:hover{border-color:var(--primary-light);box-shadow:var(--shadow)}
+    .faq-question{display:flex;align-items:center;gap:14px;padding:22px 24px;cursor:pointer}
+    .faq-question svg{width:20px;height:20px;fill:var(--primary);flex-shrink:0}
+    .faq-q-title{color:#fff;font-weight:700;font-size:1rem;flex:1}
+    .faq-arrow{width:20px;height:20px;border-right:2px solid var(--text-2);border-bottom:2px solid var(--text-2);transform:rotate(45deg);transition:transform .3s;display:inline-block;flex-shrink:0}
+    .faq-item.active .faq-arrow{transform:rotate(225deg);border-color:var(--primary)}
+    .faq-answer{max-height:0;overflow:hidden;transition:max-height .45s ease;padd ing:0 24px}
+    .faq-item.active .faq-answer{max-height:600px;padding:0 24px 24px;border-top:1px solid rgba(255,255,255,.04);padding-top:18px}
+    .faq-answer p{font-size:.88rem;color:var(--text-2);line-height:1.8;margin-bottom:10px;position:relative;padding-left:16px}
+    .faq-answer p::before{content:'';position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--primary)}
+    /* ===== 评论模块 ===== */
+    #section-comment{background:var(--bg-light)}
+    .comment-wrapper{
+      max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:340px 1fr;gap:28px;
+      background:var(--card-bg);border:1px solid rgba(255,255,255,.06);border-radius:var(--radius-lg);
+      padding:40px;backdrop-filter:blur(10px);box-shadow:var(--shadow);
+    }
+    .comment-form-wrap h3{font-size:1.2rem;font-weight:700;color:#fff;margin-bottom:22px}
+    .comment-form input,.comment-form textarea{
+      width:100%;padding:12px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.1);
+      background:rgba(0,0,0,.25);color:#fff;font-size:.88rem;margin-bottom:14px;outline:none;transition:border-color .3s;
+      font-family:inherit;
+    }
+    .comment-form input:focus,.comment-form textarea:focus{border-color:var(--primary)}
+    .comment-form textarea{height:120px;resize:vertical;line-height:1.6}
+    .comment-form .btn-primary{align-self:flex-start;border:none;cursor:pointer}
+    .comment-list-wrap{max-height:600px;overflow-y:auto;padding-right:8px;scrollbar-width:thin;scrollbar-color:var(--primary) rgba(255,255,255,.05)}
+    .comment-list-wrap::-webkit-scrollbar{width:5px}
+    .comment-list-wrap::-webkit-scrollbar-thumb{background:var(--primary);border-radius:8px}
+    .comment-item{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.04);border-radius:16px;padding:18px;margin-bottom:14px;transition:background .3s}
+    .comment-item:hover{background:rgba(255,255,255,.05)}
+    .comment-user{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .comment-avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--secondary));display:flex;align-items:center;justify-content:center;font-size:.7rem;color:#fff;font-weight:700}
+    .comment-name{font-size:.8rem;font-weight:600;color:#fff;flex:1}
+    .comment-time{font-size:.62rem;color:var(--text-2)}
+    .comment-tag{display:inline-flex;align-items:center;gap:4px;font-size:.62rem;color:var(--primary-light);background:rgba(59,130,246,.1);padding:2px 10px;border-radius:30px;margin-bottom:8px}
+    .comment-tag svg{width:10px;height:10px;stroke:var(--primary-light);fill:none;stroke-width:2}
+    .comment-content{font-size:.84rem;color:var(--text);line-height:1.7;margin-bottom:12px}
+    .comment-actions{display:flex;gap:18px}
+    .comment-actions span{display:flex;align-items:center;gap:4px;font-size:.72rem;color:var(--text-2);cursor:pointer;transition:color .3s}
+    .comment-actions span:hover{color:var(--primary-light)}
+    .comment-actions svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .load-more{display:flex;justify-content:center;align-items:center;gap:8px;padding:22px 0 0;color:var(--text-2);font-size:.84rem}
+    .load-more svg{width:16px;height:16px;stroke:var(--text-2);fill:none;stroke-width:2;display:block;animation:bounce 1.6s infinite}
+    @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+    @media(max-width:1024px){.comment-wrapper{grid-template-columns:1fr}}
+    @media(max-width:640px){.comment-wrapper{padding:24px 16px}}
+    /* ===== 页脚 ===== */
+    .site-footer{padding:50px 24px 30px;background:var(--bg);border-top:1px solid rgba(255,255,255,.05)}
+    .footer-inner{max-width:var(--max-w);margin:0 auto;text-align:center;color:var(--text-2)}
+    .footer-inner p{font-size:.8rem;margin-bottom:8px}
+    .footer-inner .copyright{margin-bottom:10px}
+    .footer-inner .disclaimer{font-size:.72rem;opacity:.7;line-height:1.7;max-width:700px;margin:0 auto}
+    /* ===== 加载动画 ===== */
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+    .section{animation:fadeInUp .7s ease-out}
+    /* ===== 通用容器 ===== */
+    .container{max-width:var(--max-w);margin:0 auto}
+  </style>
+</head>
+<body>
+  <!-- 滚动进度条 -->
+  <div class="scroll-progress"><span id="scrollBar"></span></div>
+  <!-- 粒子背景 -->
+  <canvas id="particles"></canvas>
+  <!-- 固定导航栏 -->
+  <nav class="site-nav" role="navigation">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3L2 12h4v7h6v-6h4v6h6v-7h4L12 3z"/>
+            <path d="M12 12v-4" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <span class="logo-text">湖南卫视在线直播3</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#section-home">首页</a></li>
+        <li><a href="#section-advantage">核心优势</a></li>
+        <li><a href="#section-video">精选视频</a></li>
+        <li><a href="#section-news">相关资讯</a></li>
+        <li><a href="#section-faq">常见问题</a></li>
+        <li><a href="#section-comment">评论留言</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- 首屏 Banner 区 -->
+  <section class="banner" id="section-home">
+    <div class="banner-container">
+      <div class="banner-left">
+        <div class="float-tag">
+          <svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2"/></svg>
+          全新升级 畅享观影
+        </div>
+        <h1>湖南卫视在线直播3<br>你的私人影视库</h1>
+        <p class="sub">聚合全网热门影视资源，高清流畅播放体验，<br>智能推荐只给你的心头好。</p>
+        <div class="capsule-group">
+          <span>高清4K</span><span>极速播放</span><span>有声小说</span><span>离线缓存</span>
+        </div>
+        <div class="banner-btns">
+          <a href="#section-video" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            立即体验
+          </a>
+          <a href="#section-advantage" class="btn-secondary">了解更多</a>
+        </div>
+      </div>
+      <div class="banner-right">
+        <div class="browser-window">
+          <div class="browser-bar">
+            <i></i><i></i><i></i>
+          </div>
+          <div class="browser-body">
+            <div class="col">
+              <h4>电鸽</h4>
+              <div class="product-name">湖南卫视在线直播3</div>
+              <table style="font-size:.68rem;color:var(--text-2);margin-top:8px">
+                <tr><td>版本</td><td>4.2.1</td></tr>
+                <tr><td>热门剧</td><td>2.4W</td></tr>
+              </table>
+            </div>
+            <div class="col">
+              <div class="ring-box">
+                <svg viewBox="0 0 120 120">
+                  <circle cx="60" cy="60" r="48" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="8"/>
+                  <circle id="ring1" cx="60" cy="60" r="48" fill="none" stroke="url(#grad)" stroke-width="8" stroke-linecap="round" stroke-dasharray="301.6" stroke-dashoffset="301.6" transform="rotate(-90 60 60)"/>
+                  <defs>
+                    <linearGradient id="grad">
+                      <stop offset="0%" stop-color="#3B82F6"/>
+                      <stop offset="100%" stop-color="#8B5CF6"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+            <div class="col">
+              <h4>实时数据</h4>
+              <ul>
+                <li>在线人数<span>12.8K</span></li>
+                <li>播放量<span>856万</span></li>
+                <li>好评率<span>98.2%</span></li>
+                <li>更新剧集<span>168</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 核心优势模块 -->
+  <section class="section" id="section-advantage">
+    <div class="section-head">
+      <h2>核心优势</h2>
+      <p>为什么值得选湖南卫视在线直播3</p>
+      <span class="section-divider"></span>
+    </div>
+    <div class="advantage-grid">
+      <article class="advantage-card">
+        <div class="advantage-icon"><svg viewBox="0 0 26 26"><path d="M12 2l10 10-10 10L2 12z"/><path d="M12 6l6 6-6 6-6-6z"/></svg></div>
+        <h3>极速播放引擎</h3>
+        <p>自研播放器内核&nbsp;帧帧丝滑不卡顿，智能缓存预加载，网速再差也能流畅观影。</p>
+      </article>
+      <article class="advantage-card">
+        <div class="advantage-icon"><svg viewBox="0 0 26 26"><path d="M12 3l7 3v9c0 4-3.5 6-7 8-3.5-2-7-4-7-8V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>海量正版片库</h3>
+        <p>超十万部电影剧集、独播短剧漫画，版权正规零下架，热门老片应有尽有。</p>
+      </article>
+      <article class="advantage-card">
+        <div class="advantage-icon"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="4"/><path d="M13 4v2M13 20v2M4 13h2M20 13h2M6.6 6.6l1.4 1.4M18 18l1.4 1.4M6.6 19.4L8 18M18 8l1.4-1.4"/></svg></div>
+        <h3>智能推荐算法</h3>
+        <p>深度学习你的观影偏好，千人千面精准推荐，每一次打开都是惊喜。</p>
+      </article>
+      <article class="advantage-card">
+        <div class="advantage-icon"><svg viewBox="0 0 26 26"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5V3M17 5V3M7 12h6M7 16h4"/></svg></div>
+        <h3>高清画质体验</h3>
+        <p>支持4K HDR、杜比音效，超清画质拉满质感，每一帧都是视觉享受。</p>
+      </article>
+      <article class="advantage-card">
+        <div class="advantage-icon"><svg viewBox="0 0 26 26"><rect x="3" y="3" width="20" height="15" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M17 9h2M5 15l4-3 3 2 4-3 5 4"/></svg></div>
+        <h3>多端同步观看</h3>
+        <p>手机/平板/TV/网页无缝衔接，进度自动同步，跨设备续播更贴心。</p>
+      </article>
+      <article class="advantage-card">
+        <div class="advantage-icon"><svg viewBox="0 0 26 26"><path d="M12 3v10M12 7l-2 2M12 13l-2-2M14 5h6v10H14z"/></svg></div>
+        <h3>离线下载观看</h3>
+        <p>想看的电影剧集一键缓存，没WIFI也能看，地铁上再没烦恼，旅途更愉快。</p>
+      </article>
+    </div>
+  </section>
+  <!-- 精选视频模块 -->
+  <section class="section" id="section-video">
+    <div class="section-head">
+      <h2>精选<span style="color:var(--primary-light)">视频</span></h2>
+      <p>热门剧集&amp;高分纪录片</p>
+      <span class="section-divider"></span>
+    </div>
+    <div class="video-grid" id="videoGrid">
+      <!-- 由JS渲染 -->
+    </div>
+  </section>
+  <!-- 相关资讯模块 -->
+  <section class="section" id="section-news">
+    <div class="section-head">
+      <h2>相关资讯</h2>
+      <p>影视界新鲜事 &amp; 湖南卫视在线直播3动态</p>
+      <span class="section-divider"></span>
+    </div>
+    <div class="news-grid" id="newsGrid">
+      <!-- 由JS渲染 -->
+    </div>
+  </section>
+  <!-- FAQ 常见问题模块 -->
+  <section class="section" id="section-faq">
+    <div class="section-head">
+      <h2>常见问题</h2>
+      <p>关于影视作品的一些小知识</p>
+      <span class="section-divider"></span>
+    </div>
+    <div class="faq-list" id="faqList">
+      <!-- 由JS渲染 -->
+    </div>
+  </section>
+  <!-- 评论留言模块 -->
+  <section class="section" id="section-comment">
+    <div class="section-head">
+      <h2>评论留言</h2>
+      <p>听听大家怎么说</p>
+      <span class="section-divider"></span>
+    </div>
+    <div class="comment-wrapper">
+      <div class="comment-form-wrap">
+        <h3>写下你的留言</h3>
+        <form class="comment-form" onsubmit="alert('留言发布成功！');return false">
+          <input type="text" placeholder="你的昵称" maxlength="12" required>
+          <textarea placeholder="写下你对本站剧集、功能的看法与建议..." required></textarea>
+          <button type="submit" class="btn-primary">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 12V2M3 6l4-4 4 4"/></svg>
+            发布留言
+          </button>
+        </form>
+      </div>
+      <div class="comment-list-wrap" id="commentList">
+        <!-- 由JS渲染 -->
+      </div>
+    </div>
+  </section>
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="copyright">© 2026 湖南卫视在线直播3 · 所有影视内容版权归原作者所有</p>
+      <p class="disclaimer">免责声明：本网站所有影视资源信息仅供用户学习交流使用，严禁用于商业用途。若因版权问题请联系我们删除。</p>
+    </div>
+  </footer>
+  <script>
+    /* ===== 滚动进度条 ===== */
+    var scrollBar=document.getElementById('scrollBar');
+    window.addEventListener('scroll',function(){
+      var h=document.documentElement.scrollHeight-window.innerHeight;
+      scrollBar.style.width=(h>0?(window.scrollY/h)*100+'%':'0%');
+    });
+    /* ===== 粒子背景 ===== */
+    (function(){
+      var c=document.getElementById('particles'),x=c.getContext('2d'),w,h,ps=[];
+      function rs(){w=c.width=innerWidth;h=c.height=innerHeight}
+      rs();window.addEventListener('resize',rs);
+      var pn=innerWidth<768?30:60;
+      for(var i=0;i<pn;i++){ps.push({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+1,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4})}
+      !function(){
+        x.clearRect(0,0,w,h);x.globalAlpha=.5;
+        for(var i=0;i<ps.length;i++){var p=ps[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+          x.fillStyle=p.r>2.5?'#60A5FA':'#8B5CF6';x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();}
+        x.globalAlpha=1;requestAnimationFrame(arguments.callee);
+      }();
+    })();
+    /* ===== 视频数据 ===== */
+    var videos=[
+      {title:'琅琊榜：梅长苏的权谋棋局',desc:'靖王与梅长苏合力扳倒直臣，权谋剧巅峰之作，胡歌演绎经典角色。',dur:'08:45',play:'38.2万',like:'5.2万',clas:'古装',tags:['热门'],grad:'linear-gradient(135deg,#1e3a5f,#4f3d8a)'},
+      {title:'《星际穿越》幕后视效解析',desc:'诺兰导演联手诺贝尔奖得主，基普·索恩，科学硬核的电影揭示宇宙奥秘。',dur:'12:30',play:'29.6万',like:'4.6万',clas:'科幻',tags:['高分'],grad:'linear-gradient(135deg,#0b3d5c,#1a6a8a)'},
+      {title:'狂飙：高启强黑化之路',desc:'张颂文饰演的高启强，从市井小民到黑道大佬，令人唏嘘的弧光。',dur:'10:15',play:'52.4万',like:'9.1万',clas:'犯罪',tags:['热播'],grad:'linear-gradient(135deg,#4a1f1f,#7a2e2e)'},
+      {title:'罗马假日：永恒的浪漫爱情',desc:'奥黛丽·赫本与格里高利·派克，罗马街头一日爱情，经典永不过时。',dur:'06:20',play:'12.5万',like:'2.1万',clas:'经典',tags:[],grad:'linear-gradient(135deg,#6b3a5b,#8a5a6a)'},
+      {title:'三体TV版与原著的异同',desc:'从罗辑到章北海，三体电视剧还原度剖析，科幻粉必看深度解读。',dur:'15:45',play:'88.7万',like:'13.2万',clas:'宇宙',tags:['高分','推荐'],grad:'linear-gradient(135deg,#16213e,#0f3460)'},
+      {title:'请回答1988：青春永不散场',desc:'双门洞的故事，亲情友情爱情交织，最感人的复古韩剧。',dur:'11:05',play:'41.3万',like:'6.8万',clas:'生活',tags:['催泪'],grad:'linear-gradient(135deg,#3a4d6b,#5a6b7a)'}
+    ];
+    function renderVideos(){
+      var g=document.getElementById('videoGrid');g.innerHTML='';
+      videos.forEach(function(v){
+        var card=document.createElement('article');card.className='video-card';
+        card.innerHTML=
+          '<div class="video-thumbnail" style="background:'+v.grad+'">'+
+            '<span class="tag"><svg viewBox="0 0 14 14"><path d="M2 2h10v10H2z"/><path d="M5 4v6M9 4v6"/></svg>'+v.clas+'</span>'+
+            '<div class="play-btn"><svg viewBox="0 0 20 20"><path d="M6 4l12 6-12 6z"/></svg></div>'+
+            '<span class="video-duration">'+v.dur+'</span>'+
+          '</div>'+
+          '<div class="video-info">'+
+            '<h3 class="video-title">'+v.title+'</h3>'+
+            '<p class="video-desc">'+v.desc+'</p>'+
+            '<div class="video-meta">'+
+              '<span><svg viewBox="0 0 16 16"><path d="M8 2C4.6 2 2 4.6 2 8s2.6 6 6 6 6-2.6 6-6-2.6-6-6-6zm0 11c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"/><path d="M10.5 10.5L7.5 8.5v-4h1v3.5l2.5 1.5z"/></svg>'+v.play+'</span>'+
+              '<span><svg viewBox="0 0 16 16"><path d="M8 2C4.6 2 2 4.6 2 8s2.6 6 6 6 6-2.6 6-6-2.6-6-6-6zm0 11c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z"/><path d="M8 4v4M10.5 10.5L8 8.5v-4"/></svg>'+v.like+'</span>'+
+            '</div>'+
+            '<div class="video-tags">'+
+              (v.tags[0]?'<span class="tag-video">'+v.tags[0]+'</span>':'')+
+              (v.tags[1]?'<span class="tag">'+v.tags[1]+'</span>':'')+
+            '</div>'+
+          '</div>';
+        g.appendChild(card);
+      });
+    }
+    renderVideos();
+    /* ===== 资讯数据 ===== */
+    /* 日期控制在2026年近90天(2025-12-15至2026-03-15) */
+    var news=[
+      {title:'湖南卫视在线直播3全新升级，多端同步功能正式上线',excerpt:'全新4.0版本带来更流畅体验，TV/手机无缝切换，进度自动同步，追剧更轻松。',date:'2026-03-12'},
+      {title:'2026春季档爆款剧集盘点，8部必看神作推荐',excerpt:'从悬疑到甜宠，从科幻到生活，今年春天值得期待的剧集一站解锁。',date:'2026-03-10'},
+      {title:'4K画质时代，湖南卫视在线直播3率先支持杜比视界',excerpt:'顶级画质加持，让电影每一帧的色彩都更加鲜亮，沉浸感直接拉满。',date:'2026-03-08'},
+      {title:'从《狂飙》到《三体》，国产剧出海新趋势',excerpt:'中国故事全球共鸣，国产剧集正在海外市场迎来高光时刻，你怎么看？',date:'2026-03-05'},
+      {title:'湖南卫视在线直播3启动创作者激励计划',excerpt:'优质影评、解说视频创作者扶持政策出炉，最高可获得万元现金奖励。',date:'2026-03-01'},
+      {title:'经典老片修复版上线！重温《罗马假日》',excerpt:'4K修复版高清重映，让经典永不褪色，赫本的笑容又一次治愈我们。',date:'2026-02-26'}
+    ];
+    function renderNews(){
+      var g=document.getElementById('newsGrid');g.innerHTML='';
+      news.forEach(function(n){
+        var card=document.createElement('article');card.className='news-card';
+        card.innerHTML=
+          '<div class="news-date">'+n.date+'</div>'+
+          '<h3 class="news-title">'+n.title+'</h3>'+
+          '<p class="news-excerpt">'+n.excerpt+'</p>'+
+          '<a href="#section-news" class="news-link">查看详情 →</a>';
+        g.appendChild(card);
+      });
+    }
+    renderNews();
+    /* ===== FAQ 数据 ===== */
+    var faqQ=[
+      {
+        q:'《琅琊榜》中梅长苏的真实身份是什么？',
+        a:['梅长苏本名林殊，是赤焰军主帅林燮之子，少年时意气风发。','因梅岭之战惨遭陷害，身中火寒之毒，面目全非后改名梅长苏。','他一手策划琅琊榜，以“麒麟才子”之名重返金陵为赤焰军平反。','身份在剧末被霓凰郡主认出，她也一直在等待林殊回家。','梅长苏最终选择带病出征，在战场上走完了一生。']
+      },
+      {
+        q:'《星际穿越》中的五维空间在科学上是否成立？',
+        a:['电影以基普·索恩的虫洞理论为基础，五维空间属于高维物理猜想。','现实中暂无实验证据，但相对论已验证时间膨胀现象。','五维空间允许人类感知时间维度，是科幻想象的经典表达。','影片中“他们”是未来人类在高维空间对过去施加的影响。','科学顾问团队全程参与，确保理论框架自洽严谨。']
+      },
+      {
+        q:'《狂飙》中高启强的原型是谁？',
+        a:['高启强并非直接对应单一真实人物，而是多个案件的融合缩影。','其卖鱼起家的经历与部分落马黑社会首脑有相似轨迹。','角色的可怜、可恨与可爱并存，使得形象立体饱满。','张颂文的入木三分的表演让该角色成为一代经典。','主创团队历时三年打磨剧本，参考了大量真实案例。']
+      },
+      {
+        q:'《罗马假日》拍摄时奥黛丽·赫本真的爱上格里高利·派克了吗？',
+        a:['赫本与派克在片场关系融洽，彼此十分欣赏，但未有确凿证据证明恋情。','派克后来还把赫本介绍给自己的好友梅尔·费勒，后者成了赫本的第一任丈夫。','赫本曾回忆派克是她合作过最绅士的演员之一。','银幕上的公主与记者恋情太过美好，引发观众无限遐想。','多年后派克在赫本葬礼上落泪，展现两人深厚友情。']
+      },
+      {
+        q:'《三体》电视剧和原著小说有哪些区别？',
+        a:['剧版完整保留了汪淼作为串联线索，原著中汪淼更多是早期视角人物。','史强的人设在剧中更加细腻，突显了硬汉柔情的一面。','古筝行动在剧中被重点展现，视觉冲击力极强。','罗辑的故事线在剧版第一季只做了铺垫，第二季将全面展开。','编剧团队与刘慈欣多次沟通，获得了原著授权的最大自由度。']
+      },
+      {
+        q:'《请回答1988》中德善的丈夫为什么是阿泽？',
+        a:['德善从小在家庭中被忽视，她需要一个真正把她放在第一位的人。','阿泽沉默寡言却总在细节中呵护德善，比正焕更坚定。','编剧李祐汀透露角色性格设定决定了剧情走向。','正焕的犹豫和时机错失是青春遗憾，也是故事真实感所在。','成年德善的告白中可以看出，她真心爱着阿泽。']
+      }
+    ];
+    function renderFaq(){
+      var g=document.getElementById('faqList');g.innerHTML='';
+      faqQ.forEach(function(item,i){
+        var d=document.createElement('div');d.className='faq-item'+(i===0?' active':'');
+        var ansHtml='';item.a.forEach(function(p){ansHtml+='<p>'+p+'</p>'});
+        d.innerHTML=
+          '<div class="faq-question" onclick="toggleFaq(this)">'+
+            '<svg viewBox="0 0 20 20"><path d="M10 2a8 8 0 108 8 8 8 0 00-8-8zm1 12H9v-6h2zm0-7H9v2h2z"/></svg>'+
+            '<span class="faq-q-title">'+item.q+'</span>'+
+            '<span class="faq-arrow"></span>'+
+          '</div>'+
+          '<div class="faq-answer">'+ansHtml+'</div>';
+        g.appendChild(d);
+      });
+    }
+    window.toggleFaq=function(el){
+      var item=el.parentNode,list=item.parentNode;
+      var items=list.querySelectorAll('.faq-item');
+      items.forEach(function(it){it.classList.remove('active')});
+      item.classList.add('active');
+    };
+    renderFaq();
+    /* ===== 评论数据 ===== */
+    var commentData=[
+      {name:'剧集收割机',tag:'热议',time:'2026-03-15 09:24:18',content:'湖南卫视在线直播3最近更新的短剧也太好追了！一口气刷了8集停不下来。',like:932,reply:45},
+      {name:'爱看剧的猫',tag:'好评',time:'2026-03-15 08:11:05',content:'界面很干净，没有乱七八糟的广告，观影体验太好了，真心推荐。',like:812,reply:32},
+      {name:'小鹿乱撞',tag:'催更',time:'2026-03-15 07:45:42',content:'求更新！琅琊榜第二部什么时候上线啊？等的花儿都谢了。',like:520,reply:8},
+      {name:'深海里的鱼',tag:'理性',time:'2026-03-14 22:03:19',content:'4K画质确实牛，在电视上看星际穿越太震撼了，音效也到位。',like:364,reply:12},
+      {name:'追剧狂魔',tag:'热门',time:'2026-03-14 20:30:55',content:'三体第二季快点出吧，超级期待罗辑的戏份！演员阵容确定了吗？',like:1287,reply:65},
+      {name:'奶茶不加糖',tag:'观点',time:'2026-03-14 16:22:30',content:'我觉得正焕真的意难平啊，但阿泽确实更适合德善。这就是人生吧。',like:542,reply:26},
+      {name:'风陵渡口',tag:'精彩',time:'2026-03-14 14:08:17',content:'湖南卫视在线直播3的离线下载太实用了，每天地铁上看片全靠它。',like:213,reply:6},
+      {name:'橘子汽水',tag:'讨论',time:'2026-03-14 11:40:22',content:'请问有人知道罗马假日的修复版在哪里看吗？找了好久。',like:87,reply:23},
+      {name:'昵称又被占用',tag:'吐槽',time:'2026-03-14 09:15:48',content:'偶有小卡顿，可能是网络锅。总体还是很好用得，五星鼓励。',like:156,reply:9},
+      {name:'木子李',tag:'好评',time:'2026-03-13 21:38:09',content:'推荐算法太懂我了，每次推送的都是我爱看的。这波必须点赞！',like:721,reply:18},
+      {name:'旧时光',tag:'经典',time:'2026-03-13 19:20:16',content:'重温请回答1988，看到结局真的爆哭。青春不散场，好剧永流传。',like:830,reply:29},
+      {name:'宇宙飞行士',tag:'热议',time:'2026-03-13 17:58:40',content:'三体的质感超出预期，剧版比预告片好太多，特效在线。',like:1054,reply:51},
+      {name:'北城南巷',tag:'催更',time:'2026-03-13 15:21:09',content:'湖南卫视在线直播3再多点喜剧吧，生活太需要爆米花了。',like:298,reply:4},
+      {name:'煎饼果子',tag:'讨论',time:'2026-03-13 12:45:33',content:'你们觉得狂飙里演得最好的角色是哪个？我个人站高启强。',like:412,reply:30},
+      {name:'晚风吻尽',tag:'理性',time:'2026-03-12 22:10:05',content:'关于画质提升，确实能感觉到码率变高了，细节更清楚。',like:203,reply:7},
+      {name:'萌面大盗',tag:'热门',time:'2026-03-12 20:02:18',content:'多端同步太舒服了，公司电脑看一半，回家继续。',like:689,reply:14},
+      {name:'时间的旅人',tag:'观点',time:'2026-03-12 18:13:45',content:'发现片库很丰富，很多冷门老电影都有，太棒了。',like:344,reply:5},
+      {name:'青柠微凉',tag:'精彩',time:'2026-03-12 14:47:22',content:'在电鸽上面刷完了星际穿越又刷狂飙，强烈推荐高分专区！',like:503,reply:21},
+      {name:'月下独酌',tag:'热心',time:'2026-03-12 11:09:38',content:'回复区有人问字幕问题，现在电鸽字幕可以自定义大小，很赞。',like:88,reply:11},
+      {name:'南方以南',tag:'好评',time:'2026-03-11 23:34:12',content:'用了半年了，感觉更新频率越来越快，内容也越来越丰富。',like:276,reply:8},
+      {name:'半盏清茶',tag:'理性',time:'2026-03-11 20:58:07',content:'希望弹幕功能再优化一下，弹幕密度大的时候有点卡。',like:134,reply:5},
+      {name:'风吹过的森林',tag:'热门',time:'2026-03-11 18:20:31',content:'一口气看完了《漫长的季节》，电鸽推荐正合我意！',like:602,reply:15},
+      {name:'星河滚烫',tag:'讨论',time:'2026-03-11 15:42:56',content:'三体的英文配音版效果如何？适合安利给老外朋友吗？',like:159,reply:17},
+      {name:'慢半拍',tag:'催更',time:'2026-03-11 13:10:44',content:'悬疑区已经看完了，啥时候更新啊？等不及了！',like:317,reply:2},
+      {name:'一只柠檬',tag:'精彩',time:'2026-03-10 22:33:20',content:'才发现这里也能看漫画，太惊喜了。一屏看剧一屏看漫画YYDS。',like:85,reply:6},
+      {name:'南山南',tag:'好评',time:'2026-03-10 20:26:11',content:'画质真的顶，国产片也能看4K了，电影质感瞬間拉满。',like:688,reply:10},
+      {name:'一杯美式',tag:'讨论',time:'2026-03-10 17:15:22',content:'大家觉得《狂飙》最后两集处理得怎么样？我个人觉得略仓促。',like:210,reply:28},
+      {name:'雨天听歌',tag:'理性',time:'2026-03-10 14:49:09',content:'多端同步需要登录账号，希望以后能支持游客模式。',like:47,reply:3},
+      {name:'北极熊不吃糖',tag:'热议',time:'2026-03-10 10:58:30',content:'湖南卫视在线直播3的杜比音效配合大耳机太爽了，空间感十足。',like:517,reply:12},
+      {name:'浮生若梦',tag:'经典',time:'2026-03-09 22:44:19',content:'罗马假日修复版勾起了很多回忆，好电影值得一看再看。',like:425,reply:9},
+      {name:'大锤',tag:'吐槽',time:'2026-03-09 18:31:27',content:'手机上某些剧集没有弹幕功能，希望快点上线。',like:65,reply:7},
+      {name:'纸飞机',tag:'热门',time:'2026-03-09 15:20:18',content:'首页推荐越来越准了，感觉比某些大厂还了解我的口味。',like:594,reply:14},
+      {name:'海盐味道',tag:'好评',time:'2026-03-09 12:07:43',content:'下载速度非常快，缓存完在外面看完全不卡。',like:348,reply:4},
+      {name:'深夜书虫',tag:'讨论',time:'2026-03-08 23:40:55',content:'电鸽上能看书吗？看到有有声书的入口，体验还不错。',like:102,reply:13},
+      {name:'小小追剧迷',tag:'催更',time:'2026-03-08 20:12:11',content:'求更新《我的天才女友》第四季，拜托了大佬！',like:276,reply:5},
+      {name:'会飞的鱼',tag:'精彩',time:'2026-03-08 17:36:26',content:'评论区的大家都好懂剧啊，感觉找到组织了。',like:185,reply:11},
+      {name:'蓝色多瑙河',tag:'理性',time:'2026-03-08 12:50:40',content:'希望改进搜索功能，增加按年代筛选的选项。',like:59,reply:6},
+      {name:'骑驴去南极',tag:'经典',time:'2026-03-07 22:08:37',content:'刷了5遍《请回答1988》，每一遍都会发现新的细节。',like:789,reply:33},
+      {name:'一颗小豆丁',tag:'热议',time:'2026-03-07 19:26:41',content:'三体里的特效真不是塑料感，大刘看了都要落泪。',like:901,reply:42},
+      {name:'风月无边',tag:'好评',time:'2026-03-07 16:35:14',content:'湖南卫视在线直播3的客服响应速度太赞了，有问题立刻解决。',like:452,reply:8},
+      {name:'陌上花开',tag:'讨论',time:'2026-03-07 13:22:05',content:'投票：你觉得《狂飙》最大亮点是什么？我选张颂文。',like:633,reply:50},
+      {name:'夜空中最亮的星',tag:'催更',time:'2026-03-06 23:55:30',content:'拜托快点更新《大江大河3》吧，等的花都谢了。',like:324,reply:7},
+      {name:'一只小透明',tag:'热门',time:'2026-03-06 20:18:56',content:'电鸽的片库比想象中大好多，冷门佳作也一应俱全。',like:276,reply:9},
+      {name:'柠檬蜂蜜',tag:'观点',time:'2026-03-06 17:44:29',content:'我还是觉得德善应该和正焕在一起，阿泽虽然好但太闷了。',like:78,reply:34},
+      {name:'城市漫步者',tag:'好评',time:'2026-03-06 14:01:23',content:'超喜欢电鸽的「今日推荐」栏目，每天都能发现新大陆。',like:388,reply:5},
+      {name:'沉默的羔羊',tag:'讨论',time:'2026-03-05 22:28:19',content:'建议增加一个「电影解说」频道，短视频和长视频结合。',like:113,reply:15},
+      {name:'咖啡不加糖',tag:'理性',time:'2026-03-05 18:07:55',content:'希望自动下一个播放稍微流畅些，转圈时间短一点。',like:86,reply:4},
+      {name:'奔跑的蜗牛',tag:'经典',time:'2026-03-05 15:51:12',content:'《琅琊榜》每年刷一遍，真的百看不厌。',like:542,reply:18},
+      {name:'云端漫步',tag:'精彩',time:'2026-03-05 11:24:40',content:'湖南卫视在线直播3已推荐给室友，好东西就要分享！',like:214,reply:3}
+    ];
+    function renderComments(){
+      var g=document.getElementById('commentList');g.innerHTML='';
+      commentData.forEach(function(c){
+        var d=document.createElement('div');d.className='comment-item';
+        var avatar=c.name.charAt(0);
+        d.innerHTML=
+          '<div class="comment-user">'+
+            '<div class="comment-avatar">'+avatar+'</div>'+
+            '<span class="comment-name">'+c.name+'</span>'+
+            '<span class="comment-time">'+c.time+'</span>'+
+          '</div>'+
+          '<div class="comment-tag"><svg viewBox="0 0 12 12"><path d="M6 1L10 6 6 11 2 6z"/></svg>'+c.tag+'</div>'+
+          '<p class="comment-content">'+c.content+'</p>'+
+          '<div class="comment-actions">'+
+            '<span><svg viewBox="0 0 16 16"><path d="M8 2C4.6 2 2 4.6 2 8s2.6 6 6 6 6-2.6 6-6-2.6-6-6-6zM0 8a8 8 0 1116 0A8 8 0 010 8zM8 4v4l3-2z"/></svg>'+c.like+'</span>'+
+            '<span><svg viewBox="0 0 16 16"><path d="M8 3C4.7 3 2 5.2 2 8c0 1.6.8 3 2.1 4L3 15l2.6-1.4c.7.2 1.5.4 2.4.4 3.3 0 6-2.2 6-5s-2.7-5-6-5z"/></svg>'+c.reply+'</span>'+
+          '</div>';
+        g.appendChild(d);
+      });
+    }
+    renderComments();
+  </script>
+  <!-- 结构化数据 JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type":"Organization",
+    "name":"湖南卫视在线直播3",
+    "url":"/",
+    "description":"高清影视点播与热门短剧在线观看平台",
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"18623"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"《琅琊榜》中梅长苏的真实身份是什么？","acceptedAnswer":{"@type":"Answer","text":"梅长苏本名林殊，是赤焰军主帅林燮之子，少年时意气风发。因梅岭之战惨遭陷害，身中火寒之毒，面目全非后改名梅长苏。他一手策划琅琊榜，以\"麒麟才子\"之名重返金陵为赤焰军平反。身份在剧末被霓凰郡主认出，最终带病出征在战场上走完一生。"}},
+      {"@type":"Question","name":"《星际穿越》中的五维空间在科学上是否成立？","acceptedAnswer":{"@type":"Answer","text":"电影以基普·索恩的虫洞理论为基础，五维空间属于高维物理猜想。现实中暂无实验证据，但相对论已验证时间膨胀现象。影片中的\"他们\"是未来人类在高维空间对过去施加的影响，科学顾问团队全程参与确保理论框架自洽。"}},
+      {"@type":"Question","name":"《狂飙》中高启强的原型是谁？","acceptedAnswer":{"@type":"Answer","text":"高启强并非直接对应单一真实人物，而是多个案件的融合缩影。其卖鱼起家的经历与部分落马黑社会首脑有相似轨迹。角色的可怜、可恨与可爱并存使得形象立体饱满，张颂文的入木三分的表演让该角色成为经典。"}},
+      {"@type":"Question","name":"《罗马假日》拍摄时奥黛丽·赫本真的爱上格里高利·派克了吗？","acceptedAnswer":{"@type":"Answer","text":"赫本与派克在片场关系融洽彼此欣赏，但未有确凿证据证明恋情。派克后来还把赫本介绍给自己的好友梅尔·费勒，后者成为了赫本的第一任丈夫。多年后派克在赫本葬礼上落泪，展现两人深厚友情。"}},
+      {"@type":"Question","name":"《三体》电视剧和原著小说有哪些区别？","acceptedAnswer":{"@type":"Answer","text":"剧版完整保留了汪淼作为串联线索，史强的人设在剧中更加细腻，古筝行动视觉冲击力极强。罗辑的故事线在剧版第一季只做了铺垫，第二季将全面展开。编剧团队与刘慈欣多次沟通，获得了原著授权最大自由度。"}},
+      {"@type":"Question","name":"《请回答1988》中德善的丈夫为什么是阿泽？","acceptedAnswer":{"@type":"Answer","text":"德善从小被家庭忽视，需要一个真正把她放在第一位的伴侣。阿泽沉默寡言却总在细节中呵护德善，比正焕更坚定。编剧李祐汀透露角色性格设定决定了剧情走向。正焕的犹豫与错过是青春的真实遗憾，成年德善的告白也印证了幸福选择。"}}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"VideoObject",
+    "name":"湖南卫视在线直播3精选热门视频",
+    "description":"热门剧集影视解析与精彩名场面剪辑",
+    "thumbnailUrl":"/images/video-cover.jpg",
+    "uploadDate":"2026-03-15",
+    "contentUrl":"/video/sample.mp4",
+    "publisher":{"@type":"Organization","name":"湖南卫视在线直播3"}
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Article",
+    "headline":"湖南卫视在线直播3高清影视点播平台攻略",
+    "datePublished":"2026-03-12",
+    "dateModified":"2026-03-15",
+    "author":{"@type":"Person","name":"电鸽编辑组"},
+    "publisher":{"@type":"Organization","name":"湖南卫视在线直播3"},
+    "mainEntityOfPage":"/news/2026/spring-updates"
+  }
+  </script>
+</body>
+</html>
